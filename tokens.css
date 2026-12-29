@@ -1,0 +1,249 @@
+/*
+  design-system_blue  Design Tokens
+  Copyright (c) 2026 blueshooterX
+  Licensed under the MIT License.
+
+  Token names follow design-system_sf so that existing apps can switch over.
+  Light is the default (bare :root). Dark: <html data-ui="dark">.
+  High density: <html data-density="compact">.
+
+  Fonts (Google Fonts): Instrument Sans 400-600, Noto Sans JP 400-600
+*/
+
+/* ===== Light (default) ===== */
+:root {
+    color-scheme: light;
+
+    /* Surface */
+    --bg: #FFFFFF;
+    --band: linear-gradient(90deg, #FFFFFF, #EAF0FD);
+    --panel: #FFFFFF;
+    --panel-solid: #FFFFFF;
+    --card: #FFFFFF;
+    --card-hi: #F3F6FD;
+    --field: #FFFFFF;
+    --hover: #F5F8FE;
+    --selected: #E9EEFC;
+    --scrim: rgba(16, 24, 70, .42);
+
+    /* Text */
+    --ink: #141C46;
+    --ink-2: #4C578C;
+    --ink-3: #5C6691;
+
+    /* Brand: strong = main actions, accent = selection / reaction, sky = highlight */
+    --strong: #16277E;
+    --accent: #4A45D8;
+    --accent-rgb: 74, 69, 216;
+    --accent-hover: #3A35BD;
+    --on-accent: #FFFFFF;
+    --accent-dim: #E8E7FC;
+    --accent-glow: rgba(var(--accent-rgb), .3);
+    --sky: #63B3EE;
+    --primary: #16277E;
+    --primary-hover: #4A45D8;
+    --tri: linear-gradient(90deg, var(--strong) 60%, var(--accent) 60% 85%, var(--sky) 85%);
+
+    /* Lines. No shadows: --shadow-* exist only for name compatibility */
+    --muted-rgb: 97, 107, 151;
+    --shadow-rgb: 20, 28, 70;
+    --shadow-a: 0;
+    --line: #CFD8EC;
+    --line-soft: #DDE4F4;
+    --line-strong: #8490BC;
+    --shadow-card: none;
+    --shadow-pop: none;
+
+    /* Semantic */
+    --ok: #0B6E8F;
+    --amber: #8A4A00;
+    --danger: #B3261E;
+    --ok-tint: #DDF2F7;
+    --amber-tint: #FDEED9;
+    --danger-tint: #FDECEA;
+    --now: #D9412F;
+
+    /* Categories: solid / tint / ink */
+    --c1: #16277E; --c1-tint: #E2E7F8; --c1-ink: #16277E;
+    --c2: #4A45D8; --c2-tint: #E8E7FC; --c2-ink: #3A35BD;
+    --c3: #2F8FD8; --c3-tint: #DFF0FC; --c3-ink: #0F5C97;
+    --c4: #8A63D6; --c4-tint: #F0E9FC; --c4-ink: #6A42B8;
+
+    /* Status / priority */
+    --status-backlog: #7480AE;
+    --status-wip: #4A45D8;
+    --status-pending: #C46A00;
+    --status-done: #16277E;
+    --priority-high: #B3261E;
+    --priority-middle: #4A45D8;
+    --priority-low: #63B3EE;
+
+    /* Data scale (0 = empty) */
+    --hm-0: #EEF1F8;
+    --hm-1: #C9D3F2;
+    --hm-2: #8F9FE0;
+    --hm-3: #4A45D8;
+    --hm-4: #16277E;
+
+    /* Background flow lines */
+    --flow-1: #8FA4EA;
+    --flow-2: #A9A5F0;
+    --flow-3: #8FC6EF;
+    --flow-alpha: .75;
+
+    /* Type */
+    --font-body: 'Instrument Sans', 'Noto Sans JP', system-ui, sans-serif;
+    --font-display: var(--font-body);
+    --font-mono: var(--font-body);
+    --fs-3xs: .75rem;
+    --fs-2xs: .75rem;
+    --fs-xs: .8125rem;
+    --fs-sm: .8125rem;
+    --fs-md: .875rem;
+    --fs-lg: .875rem;
+    --fs-xl: 1rem;
+    --fs-base: 1rem;
+    --fs-title: 1.75rem;
+    --fs-figure: 1.875rem;
+    --lh-body: 1.5;
+    --tracking-tight: 0;
+    --tracking-label: 0;
+    --tracking-wide: 0;
+    --tracking-wider: 0;
+    --tracking-display: 0;
+
+    /* Space */
+    --space-1: .25rem;
+    --space-2: .5rem;
+    --space-3: .75rem;
+    --space-4: 1rem;
+    --space-5: 1.5rem;
+    --space-6: 2rem;
+
+    /* Control size */
+    --h-control: 40px;
+    --h-control-sm: 32px;
+    --h-row: 44px;
+
+    /* Radius */
+    --radius-xs: 1px;
+    --radius-sm: 2px;
+    --radius-md: 2px;
+    --radius-lg: 2px;
+    --radius: 2px;
+    --radius-pill: 2px;
+
+    /* Motion */
+    --ease: cubic-bezier(.3, .8, .2, 1);
+    --dur-fast: .15s;
+    --dur-base: .3s;
+    --dur-slow: .6s;
+}
+
+/* ===== Dark ===== */
+:root[data-ui="dark"] {
+    color-scheme: dark;
+
+    --bg: #0E1434;
+    --band: linear-gradient(90deg, #0E1434, #1C2560);
+    --panel: #131A42;
+    --panel-solid: #161E4B;
+    --card: #161E4B;
+    --card-hi: #1B2456;
+    --field: #0E1434;
+    --hover: #1A2352;
+    --selected: #242E6C;
+    --scrim: rgba(4, 7, 24, .66);
+
+    --ink: #EDF0FD;
+    --ink-2: #BAC4EA;
+    --ink-3: #98A4D2;
+
+    --strong: #C6D0FF;
+    --accent: #9A97FF;
+    --accent-rgb: 154, 151, 255;
+    --accent-hover: #B9B7FF;
+    --on-accent: #0E1434;
+    --accent-dim: #2C2D74;
+    --sky: #63B3EE;
+    --primary: #4A45D8;
+    --primary-hover: #625DEC;
+
+    --muted-rgb: 152, 164, 210;
+    --shadow-rgb: 0, 0, 0;
+    --line: #303B78;
+    --line-soft: #263065;
+    --line-strong: #6E7BB8;
+
+    --ok: #7FD3EA;
+    --amber: #F5C07A;
+    --danger: #FFA59C;
+    --ok-tint: #123F56;
+    --amber-tint: #4A3315;
+    --danger-tint: #55232B;
+    --now: #FF8375;
+
+    --c1: #A9B8F5; --c1-tint: #28336F; --c1-ink: #D5DEFE;
+    --c2: #8E8BFF; --c2-tint: #302F7A; --c2-ink: #D3D1FF;
+    --c3: #63B3EE; --c3-tint: #174166; --c3-ink: #BFE3FB;
+    --c4: #B494F0; --c4-tint: #3F2F6C; --c4-ink: #E3D5FC;
+
+    --status-backlog: #8693C6;
+    --status-wip: #9A97FF;
+    --status-pending: #F5C07A;
+    --status-done: #C6D0FF;
+    --priority-high: #FFA59C;
+    --priority-middle: #9A97FF;
+    --priority-low: #63B3EE;
+
+    --hm-0: #1D2658;
+    --hm-1: #333E86;
+    --hm-2: #5A5FC4;
+    --hm-3: #9A97FF;
+    --hm-4: #D3DBFF;
+
+    --flow-1: #5E72D0;
+    --flow-2: #7D79E6;
+    --flow-3: #4C93CC;
+    --flow-alpha: .6;
+}
+
+/* ===== High density ===== */
+:root[data-density="compact"] {
+    --fs-md: .8125rem;
+    --fs-lg: .8125rem;
+    --fs-xl: .9375rem;
+    --fs-title: 1.375rem;
+    --fs-figure: 1.5rem;
+    --space-3: .5rem;
+    --space-4: .75rem;
+    --space-5: 1rem;
+    --space-6: 1.5rem;
+    --h-control: 32px;
+    --h-control-sm: 26px;
+    --h-row: 34px;
+}
+
+/* ===== Base ===== */
+body {
+    margin: 0;
+    font-family: var(--font-body);
+    font-size: var(--fs-md);
+    font-variant-numeric: tabular-nums;
+    line-height: var(--lh-body);
+    color: var(--ink);
+    background: var(--bg);
+}
+
+:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    :root {
+        --dur-fast: 0s;
+        --dur-base: 0s;
+        --dur-slow: 0s;
+    }
+}
